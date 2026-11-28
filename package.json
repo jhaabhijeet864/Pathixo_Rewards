@@ -30,9 +30,9 @@
     "qa:all": "node scripts/qa/qa-all.mjs"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^31.0.1",
-    "typescript": "^5.4.5",
-    "vitest": "^5.1.1"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
